@@ -1,2 +1,1 @@
-Contents:
-
+See the `README.md` file for general information on the extension.
