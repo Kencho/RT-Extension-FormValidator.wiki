@@ -1,22 +1,20 @@
 # File lib/FormValidator/RuleValidators/SingleField.pm (FormValidator::RuleValidators::SingleField)
 
-[[_TOC_]]
-
 ## API details
 
 ### General class information
 
-**Package:** [`FormValidator::RuleValidators::SingleField`](SingleField.pm.md)
+**Package:** [`FormValidator::RuleValidators::SingleField`](SingleField.pm)
 
 **Parents:**
 
-- [`FormValidator::AbstractRuleValidator`](../AbstractRuleValidator.pm.md)
+- [`FormValidator::AbstractRuleValidator`](../AbstractRuleValidator.pm)
 
 ### Functions
 
 #### `new()`
 
-Overrides [`FormValidator::AbstractRuleValidator::new`](../AbstractRuleValidator.pm.md)
+Overrides [`FormValidator::AbstractRuleValidator::new`](../AbstractRuleValidator.pm)
 
 
 
@@ -39,7 +37,7 @@ The constructor.
 
 #### `_Init(%args)`
 
-Overrides [`FormValidator::AbstractRuleValidator::_Init`](../AbstractRuleValidator.pm.md)
+Overrides [`FormValidator::AbstractRuleValidator::_Init`](../AbstractRuleValidator.pm)
 
 
 
@@ -76,7 +74,7 @@ Don't override, as it initializes internal attributes. Instead, call it from the
   
 #### `Validate(%form_data)`
 
-Overrides [`FormValidator::AbstractRuleValidator::Validate`](../AbstractRuleValidator.pm.md)
+Overrides [`FormValidator::AbstractRuleValidator::Validate`](../AbstractRuleValidator.pm)
 
 
 
@@ -87,11 +85,11 @@ Validates the form data using this field-based rule.
 `FormValidator::AbstractRuleValidator::Validate` for additional details on this function.
 #### `Build`
 
-Inherited from [`FormValidator::AbstractRuleValidator`](../AbstractRuleValidator.pm.md)
+Inherited from [`FormValidator::AbstractRuleValidator`](../AbstractRuleValidator.pm)
 
 #### `_Applies(%args)`
 
-Inherited from [`FormValidator::AbstractRuleValidator`](../AbstractRuleValidator.pm.md)
+Inherited from [`FormValidator::AbstractRuleValidator`](../AbstractRuleValidator.pm)
 
 
 

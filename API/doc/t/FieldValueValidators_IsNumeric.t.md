@@ -1,12 +1,10 @@
 # File t/FieldValueValidators_IsNumeric.t (t::FieldValueValidators::IsNumeric)
 
-[[_TOC_]]
-
 ## API details
 
 ### General class information
 
-**Package:** [`t::FieldValueValidators::IsNumeric`](FieldValueValidators_IsNumeric.t.md)
+**Package:** [`t::FieldValueValidators::IsNumeric`](FieldValueValidators_IsNumeric.t)
 
 ### Functions
 

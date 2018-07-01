@@ -1,12 +1,10 @@
 # File t/FieldValueValidators__NonEmpty.t (t::FieldValueValidators::NonEmpty)
 
-[[_TOC_]]
-
 ## API details
 
 ### General class information
 
-**Package:** [`t::FieldValueValidators::NonEmpty`](FieldValueValidators__NonEmpty.t.md)
+**Package:** [`t::FieldValueValidators::NonEmpty`](FieldValueValidators__NonEmpty.t)
 
 ### Functions
 

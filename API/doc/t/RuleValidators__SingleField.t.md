@@ -1,12 +1,10 @@
 # File t/RuleValidators__SingleField.t (t::RuleValidators::SingleField)
 
-[[_TOC_]]
-
 ## API details
 
 ### General class information
 
-**Package:** [`t::RuleValidators::SingleField`](RuleValidators__SingleField.t.md)
+**Package:** [`t::RuleValidators::SingleField`](RuleValidators__SingleField.t)
 
 ### Functions
 

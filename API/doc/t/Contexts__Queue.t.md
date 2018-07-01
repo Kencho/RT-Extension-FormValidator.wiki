@@ -1,12 +1,10 @@
 # File t/Contexts__Queue.t (t::Contexts::Queue)
 
-[[_TOC_]]
-
 ## API details
 
 ### General class information
 
-**Package:** [`t::Contexts::Queue`](Contexts__Queue.t.md)
+**Package:** [`t::Contexts::Queue`](Contexts__Queue.t)
 
 ### Functions
 

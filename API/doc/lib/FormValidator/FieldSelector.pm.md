@@ -1,12 +1,10 @@
 # File lib/FormValidator/FieldSelector.pm (FormValidator::FieldSelector)
 
-[[_TOC_]]
-
 ## API details
 
 ### General class information
 
-**Package:** [`FormValidator::FieldSelector`](FieldSelector.pm.md)
+**Package:** [`FormValidator::FieldSelector`](FieldSelector.pm)
 
 ### Functions
 

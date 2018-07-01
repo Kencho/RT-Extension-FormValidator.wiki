@@ -1,12 +1,10 @@
 # File t/RuleValidators__Always.t (t::RuleValidators::Always)
 
-[[_TOC_]]
-
 ## API details
 
 ### General class information
 
-**Package:** [`t::RuleValidators::Always`](RuleValidators__Always.t.md)
+**Package:** [`t::RuleValidators::Always`](RuleValidators__Always.t)
 
 ### Functions
 

@@ -1,12 +1,10 @@
 # File t/RuleValidators__RelatedFields.t (t::RuleValidators::RelatedFields)
 
-[[_TOC_]]
-
 ## API details
 
 ### General class information
 
-**Package:** [`t::RuleValidators::RelatedFields`](RuleValidators__RelatedFields.t.md)
+**Package:** [`t::RuleValidators::RelatedFields`](RuleValidators__RelatedFields.t)
 
 ### Functions
 

@@ -1,12 +1,10 @@
 # File lib/FormValidator/FormValidator.pm (FormValidator::FormValidator)
 
-[[_TOC_]]
-
 ## API details
 
 ### General class information
 
-**Package:** [`FormValidator::FormValidator`](FormValidator.pm.md)
+**Package:** [`FormValidator::FormValidator`](FormValidator.pm)
 
 ### Functions
 

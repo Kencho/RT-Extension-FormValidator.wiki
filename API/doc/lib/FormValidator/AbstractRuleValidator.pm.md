@@ -1,21 +1,19 @@
 # File lib/FormValidator/AbstractRuleValidator.pm (FormValidator::AbstractRuleValidator)
 
-[[_TOC_]]
-
 ## API details
 
 ### General class information
 
-**Package:** [`FormValidator::AbstractRuleValidator`](AbstractRuleValidator.pm.md)
+**Package:** [`FormValidator::AbstractRuleValidator`](AbstractRuleValidator.pm)
 
 **Parents:**
 
 
 **Children:**
 
-- [`FormValidator::RuleValidators::RelatedFields`](RuleValidators/RelatedFields.pm.md)
-- [`FormValidator::RuleValidators::Always`](RuleValidators/Always.pm.md)
-- [`FormValidator::RuleValidators::SingleField`](RuleValidators/SingleField.pm.md)
+- [`FormValidator::RuleValidators::RelatedFields`](RuleValidators/RelatedFields.pm)
+- [`FormValidator::RuleValidators::Always`](RuleValidators/Always.pm)
+- [`FormValidator::RuleValidators::SingleField`](RuleValidators/SingleField.pm)
 
 ### Functions
 

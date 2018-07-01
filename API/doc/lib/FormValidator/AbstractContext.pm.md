@@ -1,17 +1,15 @@
 # File lib/FormValidator/AbstractContext.pm (FormValidator::AbstractContext)
 
-[[_TOC_]]
-
 ## API details
 
 ### General class information
 
-**Package:** [`FormValidator::AbstractContext`](AbstractContext.pm.md)
+**Package:** [`FormValidator::AbstractContext`](AbstractContext.pm)
 
 **Children:**
 
-- [`FormValidator::Contexts::Universal`](Contexts/Universal.pm.md)
-- [`FormValidator::Contexts::Queue`](Contexts/Queue.pm.md)
+- [`FormValidator::Contexts::Universal`](Contexts/Universal.pm)
+- [`FormValidator::Contexts::Queue`](Contexts/Queue.pm)
 
 ### Functions
 

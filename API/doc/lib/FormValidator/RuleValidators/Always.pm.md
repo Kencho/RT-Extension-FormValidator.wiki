@@ -1,22 +1,20 @@
 # File lib/FormValidator/RuleValidators/Always.pm (FormValidator::RuleValidators::Always)
 
-[[_TOC_]]
-
 ## API details
 
 ### General class information
 
-**Package:** [`FormValidator::RuleValidators::Always`](Always.pm.md)
+**Package:** [`FormValidator::RuleValidators::Always`](Always.pm)
 
 **Parents:**
 
-- [`FormValidator::AbstractRuleValidator`](../AbstractRuleValidator.pm.md)
+- [`FormValidator::AbstractRuleValidator`](../AbstractRuleValidator.pm)
 
 ### Functions
 
 #### `new()`
 
-Overrides [`FormValidator::AbstractRuleValidator::new`](../AbstractRuleValidator.pm.md)
+Overrides [`FormValidator::AbstractRuleValidator::new`](../AbstractRuleValidator.pm)
 
 
 
@@ -31,11 +29,11 @@ The constructor.
   
 #### `_Init`
 
-Overrides [`FormValidator::AbstractRuleValidator::_Init`](../AbstractRuleValidator.pm.md)
+Overrides [`FormValidator::AbstractRuleValidator::_Init`](../AbstractRuleValidator.pm)
 
 #### `Validate(%form_data)`
 
-Overrides [`FormValidator::AbstractRuleValidator::Validate`](../AbstractRuleValidator.pm.md)
+Overrides [`FormValidator::AbstractRuleValidator::Validate`](../AbstractRuleValidator.pm)
 
 
 
@@ -46,7 +44,7 @@ Validates the form data using this "always pass" rule.
 `FormValidator::AbstractRuleValidator::Validate` for additional details on this function.
 #### `_Applies(%args)`
 
-Overrides [`FormValidator::AbstractRuleValidator::_Applies`](../AbstractRuleValidator.pm.md)
+Overrides [`FormValidator::AbstractRuleValidator::_Applies`](../AbstractRuleValidator.pm)
 
 
 
@@ -61,5 +59,5 @@ Internal function. Do not use from outside of this module.
 Always `1` (i.e., always applies).
 #### `Build`
 
-Inherited from [`FormValidator::AbstractRuleValidator`](../AbstractRuleValidator.pm.md)
+Inherited from [`FormValidator::AbstractRuleValidator`](../AbstractRuleValidator.pm)
 

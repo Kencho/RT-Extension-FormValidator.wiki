@@ -1,17 +1,15 @@
 # File lib/FormValidator/AbstractFieldValueValidator.pm (FormValidator::AbstractFieldValueValidator)
 
-[[_TOC_]]
-
 ## API details
 
 ### General class information
 
-**Package:** [`FormValidator::AbstractFieldValueValidator`](AbstractFieldValueValidator.pm.md)
+**Package:** [`FormValidator::AbstractFieldValueValidator`](AbstractFieldValueValidator.pm)
 
 **Children:**
 
-- [`FormValidator::FieldValueValidators::IsNumeric`](FieldValueValidators/IsNumeric.pm.md)
-- [`FormValidator::FieldValueValidators::NonEmpty`](FieldValueValidators/NonEmpty.pm.md)
+- [`FormValidator::FieldValueValidators::IsNumeric`](FieldValueValidators/IsNumeric.pm)
+- [`FormValidator::FieldValueValidators::NonEmpty`](FieldValueValidators/NonEmpty.pm)
 
 ### Functions
 

@@ -1,22 +1,20 @@
 # File lib/FormValidator/Contexts/Universal.pm (FormValidator::Contexts::Universal)
 
-[[_TOC_]]
-
 ## API details
 
 ### General class information
 
-**Package:** [`FormValidator::Contexts::Universal`](Universal.pm.md)
+**Package:** [`FormValidator::Contexts::Universal`](Universal.pm)
 
 **Parents:**
 
-- [`FormValidator::AbstractContext`](../AbstractContext.pm.md)
+- [`FormValidator::AbstractContext`](../AbstractContext.pm)
 
 ### Functions
 
 #### `new()`
 
-Overrides [`FormValidator::AbstractContext::new`](../AbstractContext.pm.md)
+Overrides [`FormValidator::AbstractContext::new`](../AbstractContext.pm)
 
 
 
@@ -31,11 +29,11 @@ The constructor.
   
 #### `_Init`
 
-Overrides [`FormValidator::AbstractContext::_Init`](../AbstractContext.pm.md)
+Overrides [`FormValidator::AbstractContext::_Init`](../AbstractContext.pm)
 
 #### `_Check(%args)`
 
-Overrides [`FormValidator::AbstractContext::_Check`](../AbstractContext.pm.md)
+Overrides [`FormValidator::AbstractContext::_Check`](../AbstractContext.pm)
 
 
 
@@ -46,11 +44,11 @@ Checks that the context requirements are met.
 Always `1` (although it will be negated if `Inverted`, i.e., no context meets the criteria).
 #### `Build`
 
-Inherited from [`FormValidator::AbstractContext`](../AbstractContext.pm.md)
+Inherited from [`FormValidator::AbstractContext`](../AbstractContext.pm)
 
 #### `Check(%args)`
 
-Inherited from [`FormValidator::AbstractContext`](../AbstractContext.pm.md)
+Inherited from [`FormValidator::AbstractContext`](../AbstractContext.pm)
 
 
 
@@ -85,7 +83,7 @@ Don't override this method, as it does some common operations (like inverting th
 `1` if the arguments meet the context criteria, `0` if they don't.
 #### `Inverted()`
 
-Inherited from [`FormValidator::AbstractContext`](../AbstractContext.pm.md)
+Inherited from [`FormValidator::AbstractContext`](../AbstractContext.pm)
 
 
 
@@ -96,7 +94,7 @@ Gets whether this context inverts its test (i.e., true when the criteria **isn't
 `1` when the test will return true if the criteria **isn't** met, `0` for the usual behaviour.
 #### `SetInverted($inverted)`
 
-Inherited from [`FormValidator::AbstractContext`](../AbstractContext.pm.md)
+Inherited from [`FormValidator::AbstractContext`](../AbstractContext.pm)
 
 
 

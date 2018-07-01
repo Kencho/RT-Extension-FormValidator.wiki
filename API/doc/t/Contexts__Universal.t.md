@@ -1,12 +1,10 @@
 # File t/Contexts__Universal.t (t::Contexts::Universal)
 
-[[_TOC_]]
-
 ## API details
 
 ### General class information
 
-**Package:** [`t::Contexts::Universal`](Contexts__Universal.t.md)
+**Package:** [`t::Contexts::Universal`](Contexts__Universal.t)
 
 ### Functions
 

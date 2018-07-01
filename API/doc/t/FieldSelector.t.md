@@ -1,12 +1,10 @@
 # File t/FieldSelector.t (t::FieldSelector)
 
-[[_TOC_]]
-
 ## API details
 
 ### General class information
 
-**Package:** [`t::FieldSelector`](FieldSelector.t.md)
+**Package:** [`t::FieldSelector`](FieldSelector.t)
 
 ### Functions
 

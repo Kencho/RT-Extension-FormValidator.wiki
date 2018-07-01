@@ -1,22 +1,20 @@
 # File lib/FormValidator/FieldValueValidators/IsNumeric.pm (FormValidator::FieldValueValidators::IsNumeric)
 
-[[_TOC_]]
-
 ## API details
 
 ### General class information
 
-**Package:** [`FormValidator::FieldValueValidators::IsNumeric`](IsNumeric.pm.md)
+**Package:** [`FormValidator::FieldValueValidators::IsNumeric`](IsNumeric.pm)
 
 **Parents:**
 
-- [`FormValidator::AbstractFieldValueValidator`](../AbstractFieldValueValidator.pm.md)
+- [`FormValidator::AbstractFieldValueValidator`](../AbstractFieldValueValidator.pm)
 
 ### Functions
 
 #### `new()`
 
-Overrides [`FormValidator::AbstractFieldValueValidator::new`](../AbstractFieldValueValidator.pm.md)
+Overrides [`FormValidator::AbstractFieldValueValidator::new`](../AbstractFieldValueValidator.pm)
 
 
 
@@ -43,7 +41,7 @@ The constructor.
 
 #### `_Init`
 
-Overrides [`FormValidator::AbstractFieldValueValidator::_Init`](../AbstractFieldValueValidator.pm.md)
+Overrides [`FormValidator::AbstractFieldValueValidator::_Init`](../AbstractFieldValueValidator.pm)
 
 #### `IntegerOnly()`
 
@@ -91,7 +89,7 @@ Sets whether or not negative values will be valid or not.
   
 #### `Validate($field_value, $field_name, %additional_data)`
 
-Overrides [`FormValidator::AbstractFieldValueValidator::Validate`](../AbstractFieldValueValidator.pm.md)
+Overrides [`FormValidator::AbstractFieldValueValidator::Validate`](../AbstractFieldValueValidator.pm)
 
 
 
@@ -128,5 +126,5 @@ A pair of values:
   
 #### `Build`
 
-Inherited from [`FormValidator::AbstractFieldValueValidator`](../AbstractFieldValueValidator.pm.md)
+Inherited from [`FormValidator::AbstractFieldValueValidator`](../AbstractFieldValueValidator.pm)
 
